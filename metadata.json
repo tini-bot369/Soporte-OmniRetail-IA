@@ -1,0 +1,7 @@
+{
+  "name": "Soporte OmniRetail IA",
+  "description": "Un chatbot minorista inteligente que maneja inventario, pedidos y políticas con escalamiento humano automatizado para disputas complejas.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
